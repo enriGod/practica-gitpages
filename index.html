@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Minimal — Sitio Estático</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">Studio<span>.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Cambiar tema" title="Cambiar tema">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button id="menuToggle" class="icon-btn menu-btn" aria-label="Abrir menú">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero container">
+      <div class="hero-badge">Disponible para nuevos proyectos</div>
+      <h1>Diseño digital limpio, rápido y pensado al detalle.</h1>
+      <p class="hero-subtitle">
+        Plantilla estática moderna lista para publicar en GitHub Pages, con modo claro/oscuro, diseño adaptable y cero dependencias externas.
+      </p>
+      <div class="hero-cta">
+        <a href="#contacto" class="btn btn-primary">Empezar ahora</a>
+        <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
+      </div>
+    </section>
+
+    <section id="servicios" class="section container">
+      <div class="section-header">
+        <h2>Servicios</h2>
+        <p>Soluciones enfocadas en rendimiento, claridad visual y experiencia de usuario.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="card-icon">✦</div>
+          <h3>Diseño UI/UX</h3>
+          <p>Interfaces minimalistas con jerarquía tipográfica clara y foco en la usabilidad en cualquier pantalla.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">⚡</div>
+          <h3>Desarrollo Frontend</h3>
+          <p>Código semántico, tiempos de carga instantáneos y animaciones fluidas sin librerías pesadas.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">☁</div>
+          <h3>Despliegue Continuo</h3>
+          <p>Arquitectura estática optimizada para GitHub Pages con mantenimiento simple y alta disponibilidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="nosotros" class="section container">
+      <div class="about-box reveal">
+        <div class="about-text">
+          <h2>Menos ruido, mejores resultados.</h2>
+          <p>
+            Construimos productos digitales donde cada elemento cumple una función. Esta base te permite personalizar textos, colores y secciones en minutos.
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong>99+</strong>
+            <span>Rendimiento Lighthouse</span>
+          </div>
+          <div class="stat">
+            <strong>0 KB</strong>
+            <span>Dependencias externas</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Responsivo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section container">
+      <div class="section-header">
+        <h2>Contacto</h2>
+        <p>Envía un mensaje para probar la validación y notificación interactiva.</p>
+      </div>
+
+      <form id="contactForm" class="contact-form reveal" novalidate>
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        </div>
+
+        <div class="form-group">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu idea..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Studio. Publicado en GitHub Pages.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
